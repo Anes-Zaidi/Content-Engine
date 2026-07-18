@@ -1,0 +1,54 @@
+{
+  "id": "superset-sample",
+  "watermark": { "text": "@scrollgains" },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "sceneType": "coldOpen",
+      "background": "chalk",
+      "characterAssetId": "squat-good-top",
+      "muscleHighlight": { "x": 0.4, "y": 0.25, "width": 0.2, "height": 0.28 },
+      "voiceover": { "en": "This superset will torch your chest in under a minute." }
+    },
+    {
+      "id": "hook",
+      "sceneType": "kineticWord",
+      "background": "chalk",
+      "words": [
+        { "en": "THIS" },
+        { "en": "IS" },
+        { "en": "YOUR" },
+        { "en": "SUPERSET" }
+      ]
+    },
+    {
+      "id": "squat-demo",
+      "sceneType": "exerciseDemo",
+      "background": "chalk",
+      "exercise": "squat",
+      "variant": "good",
+      "posePair": { "top": "squat-good-top", "bottom": "squat-good-bottom" },
+      "repCount": 2,
+      "titleCard": { "headline": { "en": "BODYWEIGHT SQUAT" } }
+    },
+    {
+      "id": "pushup-demo",
+      "sceneType": "exerciseDemo",
+      "background": "chalk",
+      "exercise": "pushup",
+      "variant": "good",
+      "posePair": { "top": "pushup-good-top", "bottom": "pushup-good-bottom" },
+      "repCount": 2,
+      "titleCard": { "headline": { "en": "PUSH-UP" } }
+    },
+    {
+      "id": "closer",
+      "sceneType": "kineticWord",
+      "background": "chalk",
+      "words": [
+        { "en": "STAY" },
+        { "en": "CONSISTENT" }
+      ]
+    }
+  ]
+}

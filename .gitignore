@@ -1,0 +1,9 @@
+node_modules/
+out/
+.remotion/
+dist/
+*.log
+public/audio/
+.env
+.env.*
+!.env.example

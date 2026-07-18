@@ -1,0 +1,20 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <line x1="183" y1="270" x2="140" y2="320" stroke="#12141C" stroke-width="32" stroke-linecap="round" />
+  <line x1="183" y1="270" x2="140" y2="320" stroke="#F0A63A" stroke-width="26" stroke-linecap="round" />
+  <line x1="140" y1="320" x2="175" y2="345" stroke="#12141C" stroke-width="32" stroke-linecap="round" />
+  <line x1="140" y1="320" x2="175" y2="345" stroke="#F0A63A" stroke-width="26" stroke-linecap="round" />
+  <circle cx="140" cy="320" r="13" fill="#F0A63A" stroke="#12141C" stroke-width="6" />
+  <line x1="217" y1="270" x2="260" y2="320" stroke="#12141C" stroke-width="32" stroke-linecap="round" />
+  <line x1="217" y1="270" x2="260" y2="320" stroke="#F0A63A" stroke-width="26" stroke-linecap="round" />
+  <line x1="260" y1="320" x2="225" y2="345" stroke="#12141C" stroke-width="32" stroke-linecap="round" />
+  <line x1="260" y1="320" x2="225" y2="345" stroke="#F0A63A" stroke-width="26" stroke-linecap="round" />
+  <circle cx="260" cy="320" r="13" fill="#F0A63A" stroke="#12141C" stroke-width="6" />
+  <line x1="172" y1="195" x2="120" y2="230" stroke="#12141C" stroke-width="32" stroke-linecap="round" />
+  <line x1="172" y1="195" x2="120" y2="230" stroke="#F0A63A" stroke-width="26" stroke-linecap="round" />
+  <line x1="228" y1="195" x2="280" y2="230" stroke="#12141C" stroke-width="32" stroke-linecap="round" />
+  <line x1="228" y1="195" x2="280" y2="230" stroke="#F0A63A" stroke-width="26" stroke-linecap="round" />
+  <rect x="163" y="183" width="74" height="94" rx="24" fill="#12141C" />
+  <rect x="167" y="187" width="66" height="86" rx="20" fill="#F0A63A" />
+  <circle cx="200" cy="150" r="35" fill="#12141C" />
+  <circle cx="200" cy="150" r="32" fill="#F0A63A" />
+</svg>

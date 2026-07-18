@@ -1,0 +1,89 @@
+{
+  "id": "three-mistakes-deadlift",
+  "scenes": [
+    {
+      "id": "cover",
+      "background": "chalk",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-rounded-back",
+      "headline": {
+        "en": "YOUR DEADLIFTS ARE HURTING"
+      },
+      "body": {
+        "en": "3 mistakes killing your back"
+      }
+    },
+    {
+      "id": "mistake-1",
+      "background": "secondary",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-rounded-back",
+      "headline": {
+        "en": "MISTAKE #1"
+      },
+      "subhead": {
+        "en": "ROUNDING THE TORSO"
+      },
+      "body": {
+        "en": "A rounded spine under load stresses vertebrae and discs, leading to chronic pain and acute injury."
+      }
+    },
+    {
+      "id": "mistake-2",
+      "background": "chalk",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-shallow",
+      "headline": {
+        "en": "MISTAKE #2"
+      },
+      "subhead": {
+        "en": "SHALLOW HINGE"
+      },
+      "body": {
+        "en": "Not hinging past the knees leaves the load on the lower back instead of the posterior chain."
+      }
+    },
+    {
+      "id": "mistake-3",
+      "background": "secondary",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-knees",
+      "headline": {
+        "en": "MISTAKE #3"
+      },
+      "subhead": {
+        "en": "KNEES CAVING IN"
+      },
+      "body": {
+        "en": "Knees collapsing inward shifts tension to the lumbar area and reduces lifting efficiency."
+      }
+    },
+    {
+      "id": "fix",
+      "background": "chalk",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-good-top",
+      "headline": {
+        "en": "DO THIS INSTEAD"
+      },
+      "body": {
+        "en": "Hip hinge, back neutral, chest up, drive through heels each rep."
+      }
+    },
+    {
+      "id": "close",
+      "background": "secondary",
+      "sceneType": "staticSlide",
+      "characterAssetId": "thumbs-up",
+      "headline": {
+        "en": "SAVE THIS FOR DEADLIFT DAY"
+      },
+      "body": {
+        "en": "Follow for more form breakdowns"
+      }
+    }
+  ],
+  "watermark": {
+    "text": "@scrollgains"
+  }
+}

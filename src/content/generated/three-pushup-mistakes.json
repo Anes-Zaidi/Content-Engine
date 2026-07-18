@@ -1,0 +1,89 @@
+{
+  "id": "three-pushup-mistakes",
+  "scenes": [
+    {
+      "id": "cover",
+      "background": "chalk",
+      "sceneType": "staticSlide",
+      "characterAssetId": "pushup-good-top",
+      "headline": {
+        "en": "YOUR PUSHUPS ARE FAILING"
+      },
+      "body": {
+        "en": "3 mistakes killing your progress"
+      }
+    },
+    {
+      "id": "mistake-1",
+      "background": "secondary",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-shallow",
+      "headline": {
+        "en": "MISTAKE #1"
+      },
+      "subhead": {
+        "en": "LIMITED RANGE"
+      },
+      "body": {
+        "en": "Stopping short prevents full chest activation and stalls strength gains. You need to lower until your chest nearly touches the floor each rep."
+      }
+    },
+    {
+      "id": "mistake-2",
+      "background": "chalk",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-rounded-back",
+      "headline": {
+        "en": "MISTAKE #2"
+      },
+      "subhead": {
+        "en": "ELBOWS FLARED"
+      },
+      "body": {
+        "en": "Flared elbows shift stress to the shoulders, risking impingement and reducing triceps involvement. Keep elbows tucked at about a 45-degree angle."
+      }
+    },
+    {
+      "id": "mistake-3",
+      "background": "secondary",
+      "sceneType": "staticSlide",
+      "characterAssetId": "squat-bad-knees",
+      "headline": {
+        "en": "MISTAKE #3"
+      },
+      "subhead": {
+        "en": "HIPS SAGGING"
+      },
+      "body": {
+        "en": "Letting the hips drop creates a broken core line and puts strain on the lower back. Maintain a straight plank from head to heels."
+      }
+    },
+    {
+      "id": "fix",
+      "background": "chalk",
+      "sceneType": "staticSlide",
+      "characterAssetId": "pushup-good-top",
+      "headline": {
+        "en": "DO THIS INSTEAD"
+      },
+      "body": {
+        "en": "Core tight. Body straight. Elbows at 45°. Chest to floor each rep."
+      }
+    },
+    {
+      "id": "close",
+      "background": "secondary",
+      "sceneType": "staticSlide",
+      "characterAssetId": "thumbs-up",
+      "headline": {
+        "en": "SAVE THIS FOR UPPER BODY DAY"
+      },
+      "body": {
+        "en": "Follow for more form breakdowns"
+      }
+    }
+  ],
+  "watermark": {
+    "text": "@scrollgains"
+  }
+}

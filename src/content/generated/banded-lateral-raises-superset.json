@@ -1,0 +1,86 @@
+{
+  "id": "superset-banded-lateral-raises",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "background": "chalk",
+      "sceneType": "coldOpen",
+      "characterAssetId": "squat-good-top",
+      "muscleHighlight": {
+        "x": 0.4,
+        "y": 0.25,
+        "width": 0.2,
+        "height": 0.28
+      }
+    },
+    {
+      "id": "hook",
+      "background": "chalk",
+      "sceneType": "kineticWord",
+      "words": [
+        {
+          "en": "UPPER"
+        },
+        {
+          "en": "LOWER"
+        },
+        {
+          "en": "SUPERSET"
+        }
+      ]
+    },
+    {
+      "id": "squat-demo",
+      "background": "chalk",
+      "sceneType": "exerciseDemo",
+      "exercise": "squat",
+      "variant": "good",
+      "posePair": {
+        "top": "squat-good-top",
+        "bottom": "squat-good-bottom"
+      },
+      "repCount": 2,
+      "titleCard": {
+        "headline": {
+          "en": "BODYWEIGHT SQUAT"
+        }
+      }
+    },
+    {
+      "id": "pushup-demo",
+      "background": "chalk",
+      "sceneType": "exerciseDemo",
+      "exercise": "pushup",
+      "variant": "good",
+      "posePair": {
+        "top": "pushup-good-top",
+        "bottom": "pushup-good-bottom"
+      },
+      "repCount": 2,
+      "titleCard": {
+        "headline": {
+          "en": "PUSH-UP"
+        }
+      }
+    },
+    {
+      "id": "closer",
+      "background": "chalk",
+      "sceneType": "kineticWord",
+      "words": [
+        {
+          "en": "FOLLOW"
+        },
+        {
+          "en": "FOR"
+        },
+        {
+          "en": "MORE"
+        }
+      ]
+    }
+  ],
+  "watermark": {
+    "text": "@scrollgains"
+  }
+}

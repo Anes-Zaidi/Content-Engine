@@ -1,0 +1,57 @@
+{
+  "id": "three-mistakes-sample",
+  "watermark": { "text": "@scrollgains" },
+  "scenes": [
+    {
+      "id": "cover",
+      "sceneType": "staticSlide",
+      "background": "chalk",
+      "characterAssetId": "squat-bad-knees",
+      "headline": { "en": "YOUR SQUATS AREN'T COUNTING" },
+      "body": { "en": "3 mistakes killing your progress" }
+    },
+    {
+      "id": "mistake-1",
+      "sceneType": "staticSlide",
+      "background": "secondary",
+      "characterAssetId": "squat-bad-knees",
+      "headline": { "en": "MISTAKE #1" },
+      "subhead": { "en": "KNEES CAVING IN" },
+      "body": { "en": "Your knees should track over your toes — not collapse inward. It kills your knee joints over time and cuts your power in half." }
+    },
+    {
+      "id": "mistake-2",
+      "sceneType": "staticSlide",
+      "background": "chalk",
+      "characterAssetId": "squat-bad-shallow",
+      "headline": { "en": "MISTAKE #2" },
+      "subhead": { "en": "QUARTER SQUATTING" },
+      "body": { "en": "If your hips aren't dropping below your knees, you're skipping the range of motion that actually builds strength. Depth over ego." }
+    },
+    {
+      "id": "mistake-3",
+      "sceneType": "staticSlide",
+      "background": "secondary",
+      "characterAssetId": "squat-bad-rounded-back",
+      "headline": { "en": "MISTAKE #3" },
+      "subhead": { "en": "ROUNDING YOUR BACK" },
+      "body": { "en": "A rounded lower back under load is how you end up injured. Brace your core, keep your chest up, spine neutral." }
+    },
+    {
+      "id": "fix",
+      "sceneType": "staticSlide",
+      "background": "chalk",
+      "characterAssetId": "squat-good-top",
+      "headline": { "en": "DO THIS INSTEAD" },
+      "body": { "en": "Knees out. Hips back and down. Chest up. Every rep, every time." }
+    },
+    {
+      "id": "close",
+      "sceneType": "staticSlide",
+      "background": "secondary",
+      "characterAssetId": "thumbs-up",
+      "headline": { "en": "SAVE THIS FOR LEG DAY" },
+      "body": { "en": "Follow for more form breakdowns" }
+    }
+  ]
+}
